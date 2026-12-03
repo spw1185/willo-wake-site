@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["6P58S958QF.com.willogames.wake"],
+        "components": [
+          { "/": "/join/*", "comment": "Household invites" },
+          { "/": "/buddy/*", "comment": "Buddy group invites" }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Join a household on WilloWake</title><meta name="robots" content="noindex"><link rel="icon" href="/icon.png"><link rel="apple-touch-icon" href="/icon.png"><link rel="stylesheet" href="/style.css">
+<style>.code{font-size:44px;font-weight:800;letter-spacing:8px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px 22px;display:inline-block;margin:8px 0 6px}.steps{text-align:left;max-width:460px;margin:24px auto 0}.steps li{margin:8px 0}button.copy{font:inherit;font-weight:700;border:0;background:none;color:var(--primary);cursor:pointer;padding:6px}</style></head><body><div class="wrap">
+<nav><img src="/icon.png" alt=""><a class="brand" href="/">WilloWake</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a></nav>
+<section class="hero">
+<img src="/icon.png" alt="WilloWake app icon">
+<h1>You're invited to a household</h1>
+<p class="tag">Someone wants you on their family's Morning Board. Everyone keeps their own alarm, and the whole house wakes up together.</p>
+<div id="codebox" hidden><div class="code" id="code"></div><br><button class="copy" id="copy" type="button">Copy code</button></div>
+<p><span class="badge">Coming soon to the App Store</span></p>
+<ol class="steps">
+<li>Install WilloWake on your iPhone.</li>
+<li>Come back and tap your invite link again. It opens WilloWake and fills in the code.</li>
+<li>Or open WilloWake and enter the code under <strong>Join a household with a code</strong>.</li>
+</ol>
+</section>
+<footer><span>© 2026 WilloGames</span><a href="/support/">Support</a><a href="/privacy/">Privacy Policy</a><a href="https://willogames.com">willogames.com</a></footer></div>
+<script>
+var c=(new URLSearchParams(location.search).get('c')||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,6);
+if(c.length===6){document.getElementById('code').textContent=c;document.getElementById('codebox').hidden=false;
+document.getElementById('copy').onclick=function(){navigator.clipboard&&navigator.clipboard.writeText(c).then(function(){document.getElementById('copy').textContent='Copied'})}}
+</script></body></html>
